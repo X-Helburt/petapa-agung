@@ -8,9 +8,12 @@ extends CharacterBody2D
 @onready var attack_shape: CollisionShape2D = $AttackBox/CollisionShape2D
 @onready var darah_slime: TextureProgressBar = $darah
 
-
+# stat
 const MAX_DARAH: int = 6
 const SPEED: float = 154.78
+
+# items
+const item_button := preload("res://scene/items/item_slime.tscn")
 
 var state : slime_state
 var states = {}
@@ -160,15 +163,18 @@ func respawn():
 	var tanah = get_parent().get_node("tanah") as TileMapLayer
 	if tanah:
 		var current_cell = tanah.local_to_map(position)
-		for i in 20:
+		for _i in 20:
 			var random_cell = Vector2i(
-				current_cell.x + randi_range(-6, 5),
-				current_cell.y + randi_range(-5, 6)
+				current_cell.x + randi_range(-8, 8),
+				current_cell.y + randi_range(-8, 8)
 			)
 			if tanah.get_cell_source_id(random_cell) != -1:
 				global_position = tanah.map_to_local(random_cell)
 				break
+		
+		
 	
+		
 	await get_tree().create_timer(0.1).timeout
 	collision_layer = 1
 	collision_mask = 1
@@ -178,6 +184,7 @@ func respawn():
 	set_physics_process(true)
 	set_process(true)
 	ubah_state_slime("slime idle")
+	
 
 
 func _on_regen_timeout() -> void:
@@ -190,7 +197,13 @@ func _on_regen_timeout() -> void:
 func drop_slime() -> void:
 	var loot = randf()
 	var item = randi_range(0, 10)
+	var tanah2 = get_parent().get_node("tanah") as TileMapLayer
 	if loot <= 0.6:
-		print('ok', item)
+		var items = item_button.instantiate()
+		if tanah2: pass
+		
+
+		self.get_tree().current_scene.add_child(items)
+		
 	else:
 		print('wow', item)

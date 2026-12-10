@@ -4,7 +4,7 @@ extends CharacterBody2D
 # properti
 const KECEPATAN : float = 17891
 const MAX_DARAH : int = 10
-const MAX_MANA : float = 200.0
+const MAX_MANA : float = 10
 
 var sudah_mati_player : bool = false
 var kebal_player : bool = false
@@ -168,6 +168,8 @@ func kena_serang(area: Area2D) -> void:
 		if musuh_node:
 			if "damage_musuh" in musuh_node:
 				damage_diterima = musuh_node.damage_musuh
+			elif musuh_node.has_meta("damage_musuh"):
+				damage_diterima = int(musuh_node.get_meta("damage_musuh"))
 			elif "damage" in musuh_node:
 				damage_diterima = musuh_node.damage
 		

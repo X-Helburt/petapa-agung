@@ -4,7 +4,7 @@ const FIRE_BALL_SCENE: PackedScene = preload("res://scene/player/projektile/fire
 const BIAYA_MANA: float = 5.5
 
 var cast_menunggu_animasi: bool = false
-var cooldown_tanpa_animasi: float = 0.0
+
 
 func enter() -> void:
 	if not player.gunakan_mana(BIAYA_MANA):
@@ -16,29 +16,15 @@ func enter() -> void:
 		animasi.sprite_frames.set_animation_loop("sihir", false)
 		animasi.play("sihir")
 		cast_menunggu_animasi = true
-	else:
-		push_warning("Animasi 'sihir' belum ada pada AnimatedSprite2D player.")
-		serang_fireball(player.arah_terakhir)
-		cooldown_tanpa_animasi = 0.5
 
 func exit() -> void:
 	cast_menunggu_animasi = false
-	cooldown_tanpa_animasi = 0.0
 
 func update(_delta: float) -> void:
-	if cooldown_tanpa_animasi > 0.0:
-		cooldown_tanpa_animasi -= _delta
-		if cooldown_tanpa_animasi <= 0.0 and player.state == self:
-			player.ubah_state("idle")
-		return
-	if not cast_menunggu_animasi:
-		return
-	if not is_instance_valid(player) or player.sudah_mati_player or player.state != self:
-		cast_menunggu_animasi = false
-		return
+
 
 	var animasi: AnimatedSprite2D = player.get_animasi()
-	if animasi.animation != "sihir" or animasi.is_playing():
+	if animasi.is_playing():
 		return
 
 	cast_menunggu_animasi = false

@@ -284,6 +284,18 @@ region = Rect2(96, 336, 48, 48)
 atlas = ExtResource("8_pq8ty")
 region = Rect2(144, 336, 48, 48)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_sc4n2"]
+atlas = ExtResource("8_pq8ty")
+region = Rect2(0, 336, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eeiom"]
+atlas = ExtResource("8_pq8ty")
+region = Rect2(48, 336, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gt2ev"]
+atlas = ExtResource("8_pq8ty")
+region = Rect2(96, 336, 48, 48)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_qxhxg"]
 animations = [{
 "frames": [{
@@ -580,6 +592,20 @@ animations = [{
 "loop": 0,
 "name": &"serang samping",
 "speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sc4n2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eeiom")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gt2ev")
+}],
+"loop": 1,
+"name": &"sihir",
+"speed": 5.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5jc4t"]
@@ -614,7 +640,7 @@ script = ExtResource("1_player")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1188982999]
 y_sort_enabled = true
 sprite_frames = SubResource("SpriteFrames_qxhxg")
-animation = &"diem bawah-samping"
+animation = &"sihir"
 autoplay = "diem bawah"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1125920886]

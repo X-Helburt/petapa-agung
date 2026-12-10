@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://ckmygkbgnbeu3"]
+
+[ext_resource type="Texture2D" uid="uid://deq7xvp1n7oyt" path="res://sprites/ui dan bar/Pixel UI pack 3/00.png" id="1_m0ax4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cdwag"]
+atlas = ExtResource("1_m0ax4")
+region = Rect2(192, 0, 24, 17)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_84w3d"]
+atlas = ExtResource("1_m0ax4")
+region = Rect2(216, 0, 24, 17)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qxhxg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cdwag")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_84w3d")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 10.0
+}]
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1073071452]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=598568430]
+sprite_frames = SubResource("SpriteFrames_qxhxg")
+autoplay = "default"
+frame_progress = 0.04534579

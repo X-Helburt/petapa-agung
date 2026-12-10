@@ -213,7 +213,7 @@ position = Vector2(287, 144)
 [node name="slime2" parent="." unique_id=999671893 instance=ExtResource("6_dc8kj")]
 position = Vector2(220, 91)
 
-[node name="Org" parent="." unique_id=229640688 groups=["musuh"] instance=ExtResource("7_ifcqg")]
+[node name="Org" parent="." unique_id=229640688 instance=ExtResource("7_ifcqg")]
 position = Vector2(307, 117)
 
 [node name="player" parent="." unique_id=1042506441 instance=ExtResource("8_fr4ee")]

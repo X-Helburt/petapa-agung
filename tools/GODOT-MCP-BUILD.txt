@@ -1,0 +1,5 @@
+Source: https://github.com/OREBRON/godot-mcp
+Commit: 20ca9bd083ad (module pseudo-version v0.0.0-20261108140014-20ca9bd083ad)
+Server target: Windows amd64
+Build note: source module requires Go >= 1.27.3; built with installed Go 1.27.0 after lowering only the temporary staging copy go directive. The minimum-version toolchain could not execute its compiler under Windows permissions.
+Runtime validation: MCP initialize and tools/list succeeded; Codex project_info, script_check, game_run, game_input, game_screenshot, scene_tree and node add/delete were exercised.
