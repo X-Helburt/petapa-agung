@@ -1,0 +1,20 @@
+{
+    "configurations": [
+        {
+            "args": [
+                "--path",
+                "C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/",
+                "--Enable-Debug-Mode"
+            ],
+            "console": "externalTerminal",
+            "cwd": "C:/Users/SHOFIY SALSABILA/OneDrive/Desktop",
+            "environment": [],
+            "name": "Jenova Module Debug",
+            "program": "C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot.exe",
+            "request": "launch",
+            "stopAtEntry": false,
+            "type": "cppvsdbg"
+        }
+    ],
+    "version": "0.2.0"
+}

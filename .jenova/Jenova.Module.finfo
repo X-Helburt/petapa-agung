@@ -1,0 +1,1042 @@
+All defined functions:
+
+File ../../../libgcc/emutls.c:
+148:	void *__emutls_get_address(struct __emutls_object *);
+212:	void __emutls_register_common(struct __emutls_object *, word, word, void *);
+83:	static void emutls_destroy(void *);
+99:	static void emutls_init(void);
+
+File ../../../libgcc/unwind-seh.c:
+193:	int _GCC_specific_handler(PEXCEPTION_RECORD, void *, PCONTEXT, PDISPATCHER_CONTEXT, _Unwind_Personality_Fn);
+434:	_Unwind_Reason_Code _Unwind_Backtrace(_Unwind_Trace_Fn, void *);
+425:	void _Unwind_DeleteException(struct _Unwind_Exception *);
+147:	void *_Unwind_FindEnclosingFunction(void *);
+407:	_Unwind_Reason_Code _Unwind_ForcedUnwind(struct _Unwind_Exception *, _Unwind_Stop_Fn, void *);
+100:	_Unwind_Word _Unwind_GetCFA(struct _Unwind_Context *);
+158:	_Unwind_Ptr _Unwind_GetDataRelBase(struct _Unwind_Context *);
+80:	_Unwind_Word _Unwind_GetGR(struct _Unwind_Context *, int);
+108:	_Unwind_Ptr _Unwind_GetIP(struct _Unwind_Context *);
+117:	_Unwind_Ptr _Unwind_GetIPInfo(struct _Unwind_Context *, int *);
+135:	void *_Unwind_GetLanguageSpecificData(struct _Unwind_Context *);
+141:	_Unwind_Ptr _Unwind_GetRegionStart(struct _Unwind_Context *);
+164:	_Unwind_Ptr _Unwind_GetTextRelBase(struct _Unwind_Context *);
+329:	_Unwind_Reason_Code _Unwind_RaiseException(struct _Unwind_Exception *);
+346:	void _Unwind_Resume(struct _Unwind_Exception *);
+395:	_Unwind_Reason_Code _Unwind_Resume_or_Rethrow(struct _Unwind_Exception *);
+90:	void _Unwind_SetGR(struct _Unwind_Context *, int, _Unwind_Word);
+129:	void _Unwind_SetIP(struct _Unwind_Context *, _Unwind_Ptr);
+376:	static _Unwind_Reason_Code _Unwind_ForcedUnwind_Phase2(struct _Unwind_Exception *);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/.codex/graphify-runtime/numpy/_core/tests/data/generate_umath_validation_data.cpp:
+30:	void append_random_array<double>(std::vector<double, std::allocator<double> >&, double, double, unsigned long long);
+30:	void append_random_array<float>(std::vector<float, std::allocator<float> >&, float, float, unsigned long long);
+38:	std::vector<double, std::allocator<double> > computeTrueVal<double, long double>(std::vector<double, std::allocator<double> > const&, long double (*)(long double));
+38:	std::vector<float, std::allocator<float> > computeTrueVal<float, double>(std::vector<float, std::allocator<float> > const&, double (*)(double));
+63:	std::vector<double, std::allocator<double> > generate_input_vector<double>(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >);
+63:	std::vector<float, std::allocator<float> > generate_input_vector<float>(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >);
+110:	int main();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/.jenova/generate_umath_validation_data_7475061e2e12b9f8c7df.cpp:
+	static void _GLOBAL__sub_I_main();
+	static void __tcf_10();
+	static void __tcf_11();
+	static void __tcf_12();
+	static void __tcf_13();
+	static void __tcf_14();
+	static void __tcf_15();
+	static void __tcf_2();
+	static void __tcf_3();
+	static void __tcf_4();
+	static void __tcf_5();
+	static void __tcf_6();
+	static void __tcf_7();
+	static void __tcf_8();
+	static void __tcf_9();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/.jenova/JenovaModuleLoader_d34b4914d18edcbca974.cpp:
+18:	void DummyCallback(godot::ModuleInitializationLevel);
+37:	GDExtensionBool InitializeJenovaModule(InitializerData*);
+89:	bool _JenovaBoot();
+97:	bool _JenovaShutdown();
+71:	bool jenova::sdk::RegisterBootEvent(void*, int);
+75:	bool jenova::sdk::RegisterShutdownEvent(void*, int);
+79:	bool jenova::sdk::UnregisterBootEvent(void*);
+83:	bool jenova::sdk::UnregisterShutdownEvent(void*);
+55:	static bool InsertEvent(std::vector<void*, std::allocator<void*> >&, jenova::sdk::FunctionPtr, int);
+62:	static bool RemoveEvent(std::vector<void*, std::allocator<void*> >&, jenova::sdk::FunctionPtr);
+	static void _GLOBAL__sub_I__Z13DummyCallbackN5godot25ModuleInitializationLevelE();
+	static void __tcf_10();
+	static void __tcf_11();
+	static void __tcf_12();
+	static void __tcf_13();
+	static void __tcf_14();
+	static void __tcf_15();
+	static void __tcf_16();
+	static void __tcf_17();
+	static void __tcf_2();
+	static void __tcf_3();
+	static void __tcf_4();
+	static void __tcf_5();
+	static void __tcf_6();
+	static void __tcf_7();
+	static void __tcf_8();
+	static void __tcf_9();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/.jenova/org_3a98f89e474519b6c60b.cpp:
+	static void _GLOBAL__sub_I_org_states();
+	static void __tcf_10();
+	static void __tcf_11();
+	static void __tcf_12();
+	static void __tcf_13();
+	static void __tcf_14();
+	static void __tcf_15();
+	static void __tcf_16();
+	static void __tcf_17();
+	static void __tcf_18();
+	static void __tcf_19();
+	static void __tcf_2();
+	static void __tcf_20();
+	static void __tcf_21();
+	static void __tcf_22();
+	static void __tcf_23();
+	static void __tcf_24();
+	static void __tcf_25();
+	static void __tcf_26();
+	static void __tcf_27();
+	static void __tcf_28();
+	static void __tcf_29();
+	static void __tcf_3();
+	static void __tcf_30();
+	static void __tcf_31();
+	static void __tcf_32();
+	static void __tcf_33();
+	static void __tcf_4();
+	static void __tcf_5();
+	static void __tcf_6();
+	static void __tcf_7();
+	static void __tcf_8();
+	static void __tcf_9();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/.jenova/tress_healt_e1928ce158764478d9ee.cpp:
+	static void _GLOBAL__sub_I__ZN24JNV_e1928ce158764478d9ee11_enter_treeEPN6jenova3sdk6CallerE();
+	static void __tcf_10();
+	static void __tcf_11();
+	static void __tcf_12();
+	static void __tcf_13();
+	static void __tcf_14();
+	static void __tcf_15();
+	static void __tcf_2();
+	static void __tcf_3();
+	static void __tcf_4();
+	static void __tcf_5();
+	static void __tcf_6();
+	static void __tcf_7();
+	static void __tcf_8();
+	static void __tcf_9();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/accessibility_server.hpp:
+53:	void *godot::AccessibilityServer::_gde_binding_create_callback(void*, void*);
+53:	void godot::AccessibilityServer::_gde_binding_free_callback(void*, void*, void*);
+53:	GDExtensionBool godot::AccessibilityServer::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/animated_sprite2d.hpp:
+50:	void *godot::AnimatedSprite2D::_gde_binding_create_callback(void*, void*);
+50:	void godot::AnimatedSprite2D::_gde_binding_free_callback(void*, void*, void*);
+50:	GDExtensionBool godot::AnimatedSprite2D::_gde_binding_reference_callback(void*, void*, unsigned char);
+49:	void godot::AnimatedSprite2D::~AnimatedSprite2D();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/area2d.hpp:
+50:	void *godot::Area2D::_gde_binding_create_callback(void*, void*);
+50:	void godot::Area2D::_gde_binding_free_callback(void*, void*, void*);
+50:	GDExtensionBool godot::Area2D::_gde_binding_reference_callback(void*, void*, unsigned char);
+49:	void godot::Area2D::~Area2D();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/canvas_item.hpp:
+67:	void *godot::CanvasItem::_gde_binding_create_callback(void*, void*);
+67:	void godot::CanvasItem::_gde_binding_free_callback(void*, void*, void*);
+67:	GDExtensionBool godot::CanvasItem::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/character_body2d.hpp:
+48:	void *godot::CharacterBody2D::_gde_binding_create_callback(void*, void*);
+48:	void godot::CharacterBody2D::_gde_binding_free_callback(void*, void*, void*);
+48:	GDExtensionBool godot::CharacterBody2D::_gde_binding_reference_callback(void*, void*, unsigned char);
+47:	void godot::CharacterBody2D::~CharacterBody2D();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/class_db_singleton.hpp:
+48:	void *godot::ClassDBSingleton::_gde_binding_create_callback(void*, void*);
+48:	void godot::ClassDBSingleton::_gde_binding_free_callback(void*, void*, void*);
+48:	GDExtensionBool godot::ClassDBSingleton::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/collision_object2d.hpp:
+54:	void *godot::CollisionObject2D::_gde_binding_create_callback(void*, void*);
+54:	void godot::CollisionObject2D::_gde_binding_free_callback(void*, void*, void*);
+54:	GDExtensionBool godot::CollisionObject2D::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/collision_shape2d.hpp:
+49:	void *godot::CollisionShape2D::_gde_binding_create_callback(void*, void*);
+49:	void godot::CollisionShape2D::_gde_binding_free_callback(void*, void*, void*);
+49:	GDExtensionBool godot::CollisionShape2D::_gde_binding_reference_callback(void*, void*, unsigned char);
+48:	void godot::CollisionShape2D::~CollisionShape2D();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/control.hpp:
+66:	void *godot::Control::_gde_binding_create_callback(void*, void*);
+66:	void godot::Control::_gde_binding_free_callback(void*, void*, void*);
+66:	GDExtensionBool godot::Control::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/font.hpp:
+55:	void *godot::Font::_gde_binding_create_callback(void*, void*);
+55:	void godot::Font::_gde_binding_free_callback(void*, void*, void*);
+55:	GDExtensionBool godot::Font::_gde_binding_reference_callback(void*, void*, unsigned char);
+54:	void godot::Font::~Font();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/image.hpp:
+53:	void *godot::Image::_gde_binding_create_callback(void*, void*);
+53:	void godot::Image::_gde_binding_free_callback(void*, void*, void*);
+53:	GDExtensionBool godot::Image::_gde_binding_reference_callback(void*, void*, unsigned char);
+52:	void godot::Image::~Image();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/kinematic_collision2d.hpp:
+49:	void *godot::KinematicCollision2D::_gde_binding_create_callback(void*, void*);
+49:	void godot::KinematicCollision2D::_gde_binding_free_callback(void*, void*, void*);
+49:	GDExtensionBool godot::KinematicCollision2D::_gde_binding_reference_callback(void*, void*, unsigned char);
+48:	void godot::KinematicCollision2D::~KinematicCollision2D();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/main_loop.hpp:
+44:	void *godot::MainLoop::_gde_binding_create_callback(void*, void*);
+44:	void godot::MainLoop::_gde_binding_free_callback(void*, void*, void*);
+44:	GDExtensionBool godot::MainLoop::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/material.hpp:
+47:	void *godot::Material::_gde_binding_create_callback(void*, void*);
+47:	void godot::Material::_gde_binding_free_callback(void*, void*, void*);
+47:	GDExtensionBool godot::Material::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/node.hpp:
+61:	void *godot::Node::_gde_binding_create_callback(void*, void*);
+61:	void godot::Node::_gde_binding_free_callback(void*, void*, void*);
+61:	GDExtensionBool godot::Node::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/node2d.hpp:
+48:	void *godot::Node2D::_gde_binding_create_callback(void*, void*);
+48:	void godot::Node2D::_gde_binding_free_callback(void*, void*, void*);
+48:	GDExtensionBool godot::Node2D::_gde_binding_reference_callback(void*, void*, unsigned char);
+47:	void godot::Node2D::~Node2D();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/object.hpp:
+50:	void *godot::Object::_gde_binding_create_callback(void*, void*);
+50:	void godot::Object::_gde_binding_free_callback(void*, void*, void*);
+50:	GDExtensionBool godot::Object::_gde_binding_reference_callback(void*, void*, unsigned char);
+166:	void godot::Object::~Object();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/physics_body2d.hpp:
+51:	void *godot::PhysicsBody2D::_gde_binding_create_callback(void*, void*);
+51:	void godot::PhysicsBody2D::_gde_binding_free_callback(void*, void*, void*);
+51:	GDExtensionBool godot::PhysicsBody2D::_gde_binding_reference_callback(void*, void*, unsigned char);
+50:	void godot::PhysicsBody2D::~PhysicsBody2D();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/range.hpp:
+46:	void *godot::Range::_gde_binding_create_callback(void*, void*);
+46:	void godot::Range::_gde_binding_free_callback(void*, void*, void*);
+46:	GDExtensionBool godot::Range::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/ref_counted.hpp:
+44:	void *godot::RefCounted::_gde_binding_create_callback(void*, void*);
+44:	void godot::RefCounted::_gde_binding_free_callback(void*, void*, void*);
+44:	GDExtensionBool godot::RefCounted::_gde_binding_reference_callback(void*, void*, unsigned char);
+43:	void godot::RefCounted::~RefCounted();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/resource.hpp:
+50:	void *godot::Resource::_gde_binding_create_callback(void*, void*);
+50:	void godot::Resource::_gde_binding_free_callback(void*, void*, void*);
+50:	GDExtensionBool godot::Resource::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/scene_tree.hpp:
+59:	void *godot::SceneTree::_gde_binding_create_callback(void*, void*);
+59:	void godot::SceneTree::_gde_binding_free_callback(void*, void*, void*);
+59:	GDExtensionBool godot::SceneTree::_gde_binding_reference_callback(void*, void*, unsigned char);
+58:	void godot::SceneTree::~SceneTree();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/shader.hpp:
+50:	void *godot::Shader::_gde_binding_create_callback(void*, void*);
+50:	void godot::Shader::_gde_binding_free_callback(void*, void*, void*);
+50:	GDExtensionBool godot::Shader::_gde_binding_reference_callback(void*, void*, unsigned char);
+49:	void godot::Shader::~Shader();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/text_server.hpp:
+66:	void *godot::TextServer::_gde_binding_create_callback(void*, void*);
+66:	void godot::TextServer::_gde_binding_free_callback(void*, void*, void*);
+66:	GDExtensionBool godot::TextServer::_gde_binding_reference_callback(void*, void*, unsigned char);
+65:	void godot::TextServer::~TextServer();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/texture.hpp:
+45:	void *godot::Texture::_gde_binding_create_callback(void*, void*);
+45:	void godot::Texture::_gde_binding_free_callback(void*, void*, void*);
+45:	GDExtensionBool godot::Texture::_gde_binding_reference_callback(void*, void*, unsigned char);
+44:	void godot::Texture::~Texture();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/texture2d.hpp:
+52:	void *godot::Texture2D::_gde_binding_create_callback(void*, void*);
+52:	void godot::Texture2D::_gde_binding_free_callback(void*, void*, void*);
+52:	GDExtensionBool godot::Texture2D::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/texture_progress_bar.hpp:
+50:	void *godot::TextureProgressBar::_gde_binding_create_callback(void*, void*);
+50:	void godot::TextureProgressBar::_gde_binding_free_callback(void*, void*, void*);
+50:	GDExtensionBool godot::TextureProgressBar::_gde_binding_reference_callback(void*, void*, unsigned char);
+49:	void godot::TextureProgressBar::~TextureProgressBar();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/wrapped.hpp:
+86:	bool godot::Wrapped::_is_extension_class() const;
+116:	void godot::Wrapped::~Wrapped();
+172:	void godot::internal::EngineClassRegistration<godot::AccessibilityServer>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::AnimatedSprite2D>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Area2D>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::CanvasItem>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::CharacterBody2D>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::ClassDBSingleton>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::CollisionObject2D>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::CollisionShape2D>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Control>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Font>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Image>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::KinematicCollision2D>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::MainLoop>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Material>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Node2D>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Node>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Object>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::PhysicsBody2D>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Range>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::RefCounted>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Resource>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::SceneTree>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Shader>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::TextServer>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Texture2D>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Texture>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::TextureProgressBar>::callback();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/core/memory.hpp:
+119:	void godot::memdelete_allocator<godot::List<godot::PropertyInfo, godot::DefaultAllocator>::Element, godot::DefaultAllocator>(godot::List<godot::PropertyInfo, godot::DefaultAllocator>::Element*);
+119:	void godot::memdelete_allocator<godot::List<godot::PropertyInfo, godot::DefaultAllocator>::_Data, godot::DefaultAllocator>(godot::List<godot::PropertyInfo, godot::DefaultAllocator>::_Data*);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/core/object.hpp:
+120:	godot::AnimatedSprite2D *godot::Object::cast_to<godot::AnimatedSprite2D>(godot::Object*);
+120:	godot::Area2D *godot::Object::cast_to<godot::Area2D>(godot::Object*);
+120:	godot::CharacterBody2D *godot::Object::cast_to<godot::CharacterBody2D>(godot::Object*);
+120:	godot::CollisionShape2D *godot::Object::cast_to<godot::CollisionShape2D>(godot::Object*);
+120:	godot::TextureProgressBar *godot::Object::cast_to<godot::TextureProgressBar>(godot::Object*);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/basic_string.h:
+285:	void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose();
+552:	void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&);
+646:	void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string<std::allocator<char> >(char const*, std::allocator<char> const&);
+3616:	std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >(char const*, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/basic_string.tcc:
+413:	std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_append(char const*, unsigned long long);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/hashtable.h:
+2424:	std::_Hashtable<godot::CharacterBody2D*, std::pair<godot::CharacterBody2D* const, OrgRuntimeState>, std::allocator<std::pair<godot::CharacterBody2D* const, OrgRuntimeState> >, std::__detail::_Select1st, std::equal_to<godot::CharacterBody2D*>, std::hash<godot::CharacterBody2D*>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::size_type std::_Hashtable<godot::CharacterBody2D*, std::pair<godot::CharacterBody2D* const, OrgRuntimeState>, std::allocator<std::pair<godot::CharacterBody2D* const, OrgRuntimeState> >, std::__detail::_Select1st, std::equal_to<godot::CharacterBody2D*>, std::hash<godot::CharacterBody2D*>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_erase(std::integral_constant<bool, true>, godot::CharacterBody2D* const&);
+2061:	std::_Hashtable<godot::CharacterBody2D*, std::pair<godot::CharacterBody2D* const, OrgRuntimeState>, std::allocator<std::pair<godot::CharacterBody2D* const, OrgRuntimeState> >, std::__detail::_Select1st, std::equal_to<godot::CharacterBody2D*>, std::hash<godot::CharacterBody2D*>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::__node_base_ptr std::_Hashtable<godot::CharacterBody2D*, std::pair<godot::CharacterBody2D* const, OrgRuntimeState>, std::allocator<std::pair<godot::CharacterBody2D* const, OrgRuntimeState> >, std::__detail::_Select1st, std::equal_to<godot::CharacterBody2D*>, std::hash<godot::CharacterBody2D*>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_find_before_node(unsigned long long, godot::CharacterBody2D* const&, unsigned long long) const;
+2619:	void std::_Hashtable<godot::CharacterBody2D*, std::pair<godot::CharacterBody2D* const, OrgRuntimeState>, std::allocator<std::pair<godot::CharacterBody2D* const, OrgRuntimeState> >, std::__detail::_Select1st, std::equal_to<godot::CharacterBody2D*>, std::hash<godot::CharacterBody2D*>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_rehash(unsigned long long, std::integral_constant<bool, true>);
+1723:	std::_Hashtable<godot::CharacterBody2D*, std::pair<godot::CharacterBody2D* const, OrgRuntimeState>, std::allocator<std::pair<godot::CharacterBody2D* const, OrgRuntimeState> >, std::__detail::_Select1st, std::equal_to<godot::CharacterBody2D*>, std::hash<godot::CharacterBody2D*>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::iterator std::_Hashtable<godot::CharacterBody2D*, std::pair<godot::CharacterBody2D* const, OrgRuntimeState>, std::allocator<std::pair<godot::CharacterBody2D* const, OrgRuntimeState> >, std::__detail::_Select1st, std::equal_to<godot::CharacterBody2D*>, std::hash<godot::CharacterBody2D*>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::find(godot::CharacterBody2D* const&);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/hashtable_policy.h:
+832:	std::__detail::_Map_base<godot::CharacterBody2D*, std::pair<godot::CharacterBody2D* const, OrgRuntimeState>, std::allocator<std::pair<godot::CharacterBody2D* const, OrgRuntimeState> >, std::__detail::_Select1st, std::equal_to<godot::CharacterBody2D*>, std::hash<godot::CharacterBody2D*>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::mapped_type &std::__detail::_Map_base<godot::CharacterBody2D*, std::pair<godot::CharacterBody2D* const, OrgRuntimeState>, std::allocator<std::pair<godot::CharacterBody2D* const, OrgRuntimeState> >, std::__detail::_Select1st, std::equal_to<godot::CharacterBody2D*>, std::hash<godot::CharacterBody2D*>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](godot::CharacterBody2D* const&);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/stl_vector.h:
+366:	void std::_Vector_base<double, std::allocator<double> >::~_Vector_base();
+366:	void std::_Vector_base<float, std::allocator<float> >::~_Vector_base();
+678:	void std::vector<ufunc, std::allocator<ufunc> >::vector(std::initializer_list<ufunc>, std::allocator<ufunc> const&);
+733:	void std::vector<ufunc, std::allocator<ufunc> >::~vector();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/cmath:
+97:	long double std::acos(long double);
+2239:	long double std::acosh(long double);
+116:	long double std::asin(long double);
+2257:	long double std::asinh(long double);
+135:	long double std::atan(long double);
+2275:	long double std::atanh(long double);
+2293:	long double std::cbrt(long double);
+185:	long double std::cos(long double);
+204:	long double std::cosh(long double);
+2357:	long double std::exp2(long double);
+2375:	long double std::expm1(long double);
+349:	long double std::log10(long double);
+2516:	long double std::log1p(long double);
+2535:	long double std::log2(long double);
+408:	long double std::sin(long double);
+427:	long double std::sinh(long double);
+465:	long double std::tan(long double);
+484:	long double std::tanh(long double);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/scripe/C++ Trees Limbo/tress_healt.cpp:
+20:	void JNV_e1928ce158764478d9ee::_enter_tree(jenova::sdk::Caller*);
+24:	void JNV_e1928ce158764478d9ee::_exit_tree(jenova::sdk::Caller*);
+32:	void JNV_e1928ce158764478d9ee::_process(jenova::sdk::Caller*, double);
+28:	void JNV_e1928ce158764478d9ee::_ready(jenova::sdk::Caller*);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/scripe/org.cpp:
+233:	void JNV_3a98f89e474519b6c60b::_exit_tree(jenova::sdk::Caller*);
+248:	void JNV_3a98f89e474519b6c60b::_physics_process(jenova::sdk::Caller*, double);
+239:	void JNV_3a98f89e474519b6c60b::_process(jenova::sdk::Caller*, double);
+219:	void JNV_3a98f89e474519b6c60b::_ready(jenova::sdk::Caller*);
+150:	void OrgAttackState::enter(godot::CharacterBody2D*, OrgRuntimeState&);
+155:	void OrgAttackState::exit(godot::CharacterBody2D*, OrgRuntimeState&);
+149:	OrgState OrgAttackState::get_id() const;
+160:	void OrgAttackState::physics_update(godot::CharacterBody2D*, OrgRuntimeState&, double);
+159:	void OrgAttackState::update(godot::CharacterBody2D*, OrgRuntimeState&, double);
+146:	void OrgAttackState::~OrgAttackState();
+178:	void OrgDeadState::enter(godot::CharacterBody2D*, OrgRuntimeState&);
+191:	void OrgDeadState::exit(godot::CharacterBody2D*, OrgRuntimeState&);
+177:	OrgState OrgDeadState::get_id() const;
+193:	void OrgDeadState::physics_update(godot::CharacterBody2D*, OrgRuntimeState&, double);
+192:	void OrgDeadState::update(godot::CharacterBody2D*, OrgRuntimeState&, double);
+174:	void OrgDeadState::~OrgDeadState();
+98:	void OrgIdleState::enter(godot::CharacterBody2D*, OrgRuntimeState&);
+104:	void OrgIdleState::exit(godot::CharacterBody2D*, OrgRuntimeState&);
+97:	OrgState OrgIdleState::get_id() const;
+106:	void OrgIdleState::physics_update(godot::CharacterBody2D*, OrgRuntimeState&, double);
+105:	void OrgIdleState::update(godot::CharacterBody2D*, OrgRuntimeState&, double);
+94:	void OrgIdleState::~OrgIdleState();
+116:	void OrgWalkState::enter(godot::CharacterBody2D*, OrgRuntimeState&);
+121:	void OrgWalkState::exit(godot::CharacterBody2D*, OrgRuntimeState&);
+115:	OrgState OrgWalkState::get_id() const;
+126:	void OrgWalkState::physics_update(godot::CharacterBody2D*, OrgRuntimeState&, double);
+125:	void OrgWalkState::update(godot::CharacterBody2D*, OrgRuntimeState&, double);
+112:	void OrgWalkState::~OrgWalkState();
+52:	void atur_hitbox_serang(godot::Area2D*, godot::CollisionShape2D*, bool);
+62:	void atur_hud_darah(godot::CharacterBody2D*, int, bool);
+212:	OrgStateBehavior *cari_state_mati_org();
+201:	OrgStateBehavior *cari_state_org(OrgState);
+70:	void mainkan_animasi_idle(godot::CharacterBody2D*);
+77:	void set_attack_box(godot::CharacterBody2D*, bool);
+86:	void ubah_state_org(godot::CharacterBody2D*, OrgRuntimeState&, OrgStateBehavior*);
+All defined functions:
+
+File ../../../libgcc/emutls.c:
+148:	void *__emutls_get_address(struct __emutls_object *);
+212:	void __emutls_register_common(struct __emutls_object *, word, word, void *);
+83:	static void emutls_destroy(void *);
+99:	static void emutls_init(void);
+
+File ../../../libgcc/unwind-seh.c:
+193:	int _GCC_specific_handler(PEXCEPTION_RECORD, void *, PCONTEXT, PDISPATCHER_CONTEXT, _Unwind_Personality_Fn);
+434:	_Unwind_Reason_Code _Unwind_Backtrace(_Unwind_Trace_Fn, void *);
+425:	void _Unwind_DeleteException(struct _Unwind_Exception *);
+147:	void *_Unwind_FindEnclosingFunction(void *);
+407:	_Unwind_Reason_Code _Unwind_ForcedUnwind(struct _Unwind_Exception *, _Unwind_Stop_Fn, void *);
+100:	_Unwind_Word _Unwind_GetCFA(struct _Unwind_Context *);
+158:	_Unwind_Ptr _Unwind_GetDataRelBase(struct _Unwind_Context *);
+80:	_Unwind_Word _Unwind_GetGR(struct _Unwind_Context *, int);
+108:	_Unwind_Ptr _Unwind_GetIP(struct _Unwind_Context *);
+117:	_Unwind_Ptr _Unwind_GetIPInfo(struct _Unwind_Context *, int *);
+135:	void *_Unwind_GetLanguageSpecificData(struct _Unwind_Context *);
+141:	_Unwind_Ptr _Unwind_GetRegionStart(struct _Unwind_Context *);
+164:	_Unwind_Ptr _Unwind_GetTextRelBase(struct _Unwind_Context *);
+329:	_Unwind_Reason_Code _Unwind_RaiseException(struct _Unwind_Exception *);
+346:	void _Unwind_Resume(struct _Unwind_Exception *);
+395:	_Unwind_Reason_Code _Unwind_Resume_or_Rethrow(struct _Unwind_Exception *);
+90:	void _Unwind_SetGR(struct _Unwind_Context *, int, _Unwind_Word);
+129:	void _Unwind_SetIP(struct _Unwind_Context *, _Unwind_Ptr);
+376:	static _Unwind_Reason_Code _Unwind_ForcedUnwind_Phase2(struct _Unwind_Exception *);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/.codex/graphify-runtime/numpy/_core/tests/data/generate_umath_validation_data.cpp:
+30:	void append_random_array<double>(std::vector<double, std::allocator<double> >&, double, double, unsigned long long);
+30:	void append_random_array<float>(std::vector<float, std::allocator<float> >&, float, float, unsigned long long);
+38:	std::vector<double, std::allocator<double> > computeTrueVal<double, long double>(std::vector<double, std::allocator<double> > const&, long double (*)(long double));
+38:	std::vector<float, std::allocator<float> > computeTrueVal<float, double>(std::vector<float, std::allocator<float> > const&, double (*)(double));
+63:	std::vector<double, std::allocator<double> > generate_input_vector<double>(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >);
+63:	std::vector<float, std::allocator<float> > generate_input_vector<float>(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >);
+110:	int main();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/.jenova/generate_umath_validation_data_7475061e2e12b9f8c7df.cpp:
+	static void _GLOBAL__sub_I_main();
+	static void __tcf_10();
+	static void __tcf_11();
+	static void __tcf_12();
+	static void __tcf_13();
+	static void __tcf_14();
+	static void __tcf_15();
+	static void __tcf_2();
+	static void __tcf_3();
+	static void __tcf_4();
+	static void __tcf_5();
+	static void __tcf_6();
+	static void __tcf_7();
+	static void __tcf_8();
+	static void __tcf_9();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/.jenova/JenovaModuleLoader_d34b4914d18edcbca974.cpp:
+18:	void DummyCallback(godot::ModuleInitializationLevel);
+37:	GDExtensionBool InitializeJenovaModule(InitializerData*);
+89:	bool _JenovaBoot();
+97:	bool _JenovaShutdown();
+71:	bool jenova::sdk::RegisterBootEvent(void*, int);
+75:	bool jenova::sdk::RegisterShutdownEvent(void*, int);
+79:	bool jenova::sdk::UnregisterBootEvent(void*);
+83:	bool jenova::sdk::UnregisterShutdownEvent(void*);
+55:	static bool InsertEvent(std::vector<void*, std::allocator<void*> >&, jenova::sdk::FunctionPtr, int);
+62:	static bool RemoveEvent(std::vector<void*, std::allocator<void*> >&, jenova::sdk::FunctionPtr);
+	static void _GLOBAL__sub_I__Z13DummyCallbackN5godot25ModuleInitializationLevelE();
+	static void __tcf_10();
+	static void __tcf_11();
+	static void __tcf_12();
+	static void __tcf_13();
+	static void __tcf_14();
+	static void __tcf_15();
+	static void __tcf_16();
+	static void __tcf_17();
+	static void __tcf_2();
+	static void __tcf_3();
+	static void __tcf_4();
+	static void __tcf_5();
+	static void __tcf_6();
+	static void __tcf_7();
+	static void __tcf_8();
+	static void __tcf_9();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/.jenova/org_3a98f89e474519b6c60b.cpp:
+	static void _GLOBAL__sub_I_org_states();
+	static void __tcf_10();
+	static void __tcf_11();
+	static void __tcf_12();
+	static void __tcf_13();
+	static void __tcf_14();
+	static void __tcf_15();
+	static void __tcf_16();
+	static void __tcf_17();
+	static void __tcf_18();
+	static void __tcf_19();
+	static void __tcf_2();
+	static void __tcf_20();
+	static void __tcf_21();
+	static void __tcf_22();
+	static void __tcf_23();
+	static void __tcf_24();
+	static void __tcf_25();
+	static void __tcf_26();
+	static void __tcf_27();
+	static void __tcf_28();
+	static void __tcf_29();
+	static void __tcf_3();
+	static void __tcf_4();
+	static void __tcf_5();
+	static void __tcf_6();
+	static void __tcf_7();
+	static void __tcf_8();
+	static void __tcf_9();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/.jenova/tress_healt_e1928ce158764478d9ee.cpp:
+	static void _GLOBAL__sub_I__ZN24JNV_e1928ce158764478d9ee11_enter_treeEPN6jenova3sdk6CallerE();
+	static void __tcf_10();
+	static void __tcf_11();
+	static void __tcf_12();
+	static void __tcf_13();
+	static void __tcf_14();
+	static void __tcf_15();
+	static void __tcf_2();
+	static void __tcf_3();
+	static void __tcf_4();
+	static void __tcf_5();
+	static void __tcf_6();
+	static void __tcf_7();
+	static void __tcf_8();
+	static void __tcf_9();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/accessibility_server.hpp:
+53:	void *godot::AccessibilityServer::_gde_binding_create_callback(void*, void*);
+53:	void godot::AccessibilityServer::_gde_binding_free_callback(void*, void*, void*);
+53:	GDExtensionBool godot::AccessibilityServer::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/animated_sprite2d.hpp:
+50:	void *godot::AnimatedSprite2D::_gde_binding_create_callback(void*, void*);
+50:	void godot::AnimatedSprite2D::_gde_binding_free_callback(void*, void*, void*);
+50:	GDExtensionBool godot::AnimatedSprite2D::_gde_binding_reference_callback(void*, void*, unsigned char);
+49:	void godot::AnimatedSprite2D::~AnimatedSprite2D();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/area2d.hpp:
+50:	void *godot::Area2D::_gde_binding_create_callback(void*, void*);
+50:	void godot::Area2D::_gde_binding_free_callback(void*, void*, void*);
+50:	GDExtensionBool godot::Area2D::_gde_binding_reference_callback(void*, void*, unsigned char);
+49:	void godot::Area2D::~Area2D();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/canvas_item.hpp:
+67:	void *godot::CanvasItem::_gde_binding_create_callback(void*, void*);
+67:	void godot::CanvasItem::_gde_binding_free_callback(void*, void*, void*);
+67:	GDExtensionBool godot::CanvasItem::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/character_body2d.hpp:
+48:	void *godot::CharacterBody2D::_gde_binding_create_callback(void*, void*);
+48:	void godot::CharacterBody2D::_gde_binding_free_callback(void*, void*, void*);
+48:	GDExtensionBool godot::CharacterBody2D::_gde_binding_reference_callback(void*, void*, unsigned char);
+47:	void godot::CharacterBody2D::~CharacterBody2D();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/class_db_singleton.hpp:
+48:	void *godot::ClassDBSingleton::_gde_binding_create_callback(void*, void*);
+48:	void godot::ClassDBSingleton::_gde_binding_free_callback(void*, void*, void*);
+48:	GDExtensionBool godot::ClassDBSingleton::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/collision_object2d.hpp:
+54:	void *godot::CollisionObject2D::_gde_binding_create_callback(void*, void*);
+54:	void godot::CollisionObject2D::_gde_binding_free_callback(void*, void*, void*);
+54:	GDExtensionBool godot::CollisionObject2D::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/collision_shape2d.hpp:
+49:	void *godot::CollisionShape2D::_gde_binding_create_callback(void*, void*);
+49:	void godot::CollisionShape2D::_gde_binding_free_callback(void*, void*, void*);
+49:	GDExtensionBool godot::CollisionShape2D::_gde_binding_reference_callback(void*, void*, unsigned char);
+48:	void godot::CollisionShape2D::~CollisionShape2D();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/control.hpp:
+66:	void *godot::Control::_gde_binding_create_callback(void*, void*);
+66:	void godot::Control::_gde_binding_free_callback(void*, void*, void*);
+66:	GDExtensionBool godot::Control::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/font.hpp:
+55:	void *godot::Font::_gde_binding_create_callback(void*, void*);
+55:	void godot::Font::_gde_binding_free_callback(void*, void*, void*);
+55:	GDExtensionBool godot::Font::_gde_binding_reference_callback(void*, void*, unsigned char);
+54:	void godot::Font::~Font();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/image.hpp:
+53:	void *godot::Image::_gde_binding_create_callback(void*, void*);
+53:	void godot::Image::_gde_binding_free_callback(void*, void*, void*);
+53:	GDExtensionBool godot::Image::_gde_binding_reference_callback(void*, void*, unsigned char);
+52:	void godot::Image::~Image();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/kinematic_collision2d.hpp:
+49:	void *godot::KinematicCollision2D::_gde_binding_create_callback(void*, void*);
+49:	void godot::KinematicCollision2D::_gde_binding_free_callback(void*, void*, void*);
+49:	GDExtensionBool godot::KinematicCollision2D::_gde_binding_reference_callback(void*, void*, unsigned char);
+48:	void godot::KinematicCollision2D::~KinematicCollision2D();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/main_loop.hpp:
+44:	void *godot::MainLoop::_gde_binding_create_callback(void*, void*);
+44:	void godot::MainLoop::_gde_binding_free_callback(void*, void*, void*);
+44:	GDExtensionBool godot::MainLoop::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/material.hpp:
+47:	void *godot::Material::_gde_binding_create_callback(void*, void*);
+47:	void godot::Material::_gde_binding_free_callback(void*, void*, void*);
+47:	GDExtensionBool godot::Material::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/node.hpp:
+61:	void *godot::Node::_gde_binding_create_callback(void*, void*);
+61:	void godot::Node::_gde_binding_free_callback(void*, void*, void*);
+61:	GDExtensionBool godot::Node::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/node2d.hpp:
+48:	void *godot::Node2D::_gde_binding_create_callback(void*, void*);
+48:	void godot::Node2D::_gde_binding_free_callback(void*, void*, void*);
+48:	GDExtensionBool godot::Node2D::_gde_binding_reference_callback(void*, void*, unsigned char);
+47:	void godot::Node2D::~Node2D();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/object.hpp:
+50:	void *godot::Object::_gde_binding_create_callback(void*, void*);
+50:	void godot::Object::_gde_binding_free_callback(void*, void*, void*);
+50:	GDExtensionBool godot::Object::_gde_binding_reference_callback(void*, void*, unsigned char);
+166:	void godot::Object::~Object();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/physics_body2d.hpp:
+51:	void *godot::PhysicsBody2D::_gde_binding_create_callback(void*, void*);
+51:	void godot::PhysicsBody2D::_gde_binding_free_callback(void*, void*, void*);
+51:	GDExtensionBool godot::PhysicsBody2D::_gde_binding_reference_callback(void*, void*, unsigned char);
+50:	void godot::PhysicsBody2D::~PhysicsBody2D();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/range.hpp:
+46:	void *godot::Range::_gde_binding_create_callback(void*, void*);
+46:	void godot::Range::_gde_binding_free_callback(void*, void*, void*);
+46:	GDExtensionBool godot::Range::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/ref_counted.hpp:
+44:	void *godot::RefCounted::_gde_binding_create_callback(void*, void*);
+44:	void godot::RefCounted::_gde_binding_free_callback(void*, void*, void*);
+44:	GDExtensionBool godot::RefCounted::_gde_binding_reference_callback(void*, void*, unsigned char);
+43:	void godot::RefCounted::~RefCounted();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/resource.hpp:
+50:	void *godot::Resource::_gde_binding_create_callback(void*, void*);
+50:	void godot::Resource::_gde_binding_free_callback(void*, void*, void*);
+50:	GDExtensionBool godot::Resource::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/scene_tree.hpp:
+59:	void *godot::SceneTree::_gde_binding_create_callback(void*, void*);
+59:	void godot::SceneTree::_gde_binding_free_callback(void*, void*, void*);
+59:	GDExtensionBool godot::SceneTree::_gde_binding_reference_callback(void*, void*, unsigned char);
+58:	void godot::SceneTree::~SceneTree();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/shader.hpp:
+50:	void *godot::Shader::_gde_binding_create_callback(void*, void*);
+50:	void godot::Shader::_gde_binding_free_callback(void*, void*, void*);
+50:	GDExtensionBool godot::Shader::_gde_binding_reference_callback(void*, void*, unsigned char);
+49:	void godot::Shader::~Shader();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/text_server.hpp:
+66:	void *godot::TextServer::_gde_binding_create_callback(void*, void*);
+66:	void godot::TextServer::_gde_binding_free_callback(void*, void*, void*);
+66:	GDExtensionBool godot::TextServer::_gde_binding_reference_callback(void*, void*, unsigned char);
+65:	void godot::TextServer::~TextServer();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/texture.hpp:
+45:	void *godot::Texture::_gde_binding_create_callback(void*, void*);
+45:	void godot::Texture::_gde_binding_free_callback(void*, void*, void*);
+45:	GDExtensionBool godot::Texture::_gde_binding_reference_callback(void*, void*, unsigned char);
+44:	void godot::Texture::~Texture();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/texture2d.hpp:
+52:	void *godot::Texture2D::_gde_binding_create_callback(void*, void*);
+52:	void godot::Texture2D::_gde_binding_free_callback(void*, void*, void*);
+52:	GDExtensionBool godot::Texture2D::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/texture_progress_bar.hpp:
+50:	void *godot::TextureProgressBar::_gde_binding_create_callback(void*, void*);
+50:	void godot::TextureProgressBar::_gde_binding_free_callback(void*, void*, void*);
+50:	GDExtensionBool godot::TextureProgressBar::_gde_binding_reference_callback(void*, void*, unsigned char);
+49:	void godot::TextureProgressBar::~TextureProgressBar();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/wrapped.hpp:
+86:	bool godot::Wrapped::_is_extension_class() const;
+116:	void godot::Wrapped::~Wrapped();
+172:	void godot::internal::EngineClassRegistration<godot::AccessibilityServer>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::AnimatedSprite2D>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Area2D>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::CanvasItem>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::CharacterBody2D>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::ClassDBSingleton>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::CollisionObject2D>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::CollisionShape2D>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Control>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Font>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Image>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::KinematicCollision2D>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::MainLoop>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Material>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Node2D>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Node>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Object>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::PhysicsBody2D>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Range>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::RefCounted>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Resource>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::SceneTree>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Shader>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::TextServer>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Texture2D>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Texture>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::TextureProgressBar>::callback();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/core/memory.hpp:
+119:	void godot::memdelete_allocator<godot::List<godot::PropertyInfo, godot::DefaultAllocator>::Element, godot::DefaultAllocator>(godot::List<godot::PropertyInfo, godot::DefaultAllocator>::Element*);
+119:	void godot::memdelete_allocator<godot::List<godot::PropertyInfo, godot::DefaultAllocator>::_Data, godot::DefaultAllocator>(godot::List<godot::PropertyInfo, godot::DefaultAllocator>::_Data*);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/core/object.hpp:
+120:	godot::AnimatedSprite2D *godot::Object::cast_to<godot::AnimatedSprite2D>(godot::Object*);
+120:	godot::Area2D *godot::Object::cast_to<godot::Area2D>(godot::Object*);
+120:	godot::CharacterBody2D *godot::Object::cast_to<godot::CharacterBody2D>(godot::Object*);
+120:	godot::CollisionShape2D *godot::Object::cast_to<godot::CollisionShape2D>(godot::Object*);
+120:	godot::TextureProgressBar *godot::Object::cast_to<godot::TextureProgressBar>(godot::Object*);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/basic_string.h:
+285:	void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose();
+552:	void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&);
+646:	void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string<std::allocator<char> >(char const*, std::allocator<char> const&);
+3616:	std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >(char const*, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/basic_string.tcc:
+413:	std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_append(char const*, unsigned long long);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/hashtable.h:
+2424:	std::_Hashtable<godot::CharacterBody2D*, std::pair<godot::CharacterBody2D* const, OrgRuntimeState>, std::allocator<std::pair<godot::CharacterBody2D* const, OrgRuntimeState> >, std::__detail::_Select1st, std::equal_to<godot::CharacterBody2D*>, std::hash<godot::CharacterBody2D*>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::size_type std::_Hashtable<godot::CharacterBody2D*, std::pair<godot::CharacterBody2D* const, OrgRuntimeState>, std::allocator<std::pair<godot::CharacterBody2D* const, OrgRuntimeState> >, std::__detail::_Select1st, std::equal_to<godot::CharacterBody2D*>, std::hash<godot::CharacterBody2D*>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_erase(std::integral_constant<bool, true>, godot::CharacterBody2D* const&);
+2061:	std::_Hashtable<godot::CharacterBody2D*, std::pair<godot::CharacterBody2D* const, OrgRuntimeState>, std::allocator<std::pair<godot::CharacterBody2D* const, OrgRuntimeState> >, std::__detail::_Select1st, std::equal_to<godot::CharacterBody2D*>, std::hash<godot::CharacterBody2D*>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::__node_base_ptr std::_Hashtable<godot::CharacterBody2D*, std::pair<godot::CharacterBody2D* const, OrgRuntimeState>, std::allocator<std::pair<godot::CharacterBody2D* const, OrgRuntimeState> >, std::__detail::_Select1st, std::equal_to<godot::CharacterBody2D*>, std::hash<godot::CharacterBody2D*>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_find_before_node(unsigned long long, godot::CharacterBody2D* const&, unsigned long long) const;
+2619:	void std::_Hashtable<godot::CharacterBody2D*, std::pair<godot::CharacterBody2D* const, OrgRuntimeState>, std::allocator<std::pair<godot::CharacterBody2D* const, OrgRuntimeState> >, std::__detail::_Select1st, std::equal_to<godot::CharacterBody2D*>, std::hash<godot::CharacterBody2D*>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_rehash(unsigned long long, std::integral_constant<bool, true>);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/hashtable_policy.h:
+832:	std::__detail::_Map_base<godot::CharacterBody2D*, std::pair<godot::CharacterBody2D* const, OrgRuntimeState>, std::allocator<std::pair<godot::CharacterBody2D* const, OrgRuntimeState> >, std::__detail::_Select1st, std::equal_to<godot::CharacterBody2D*>, std::hash<godot::CharacterBody2D*>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::mapped_type &std::__detail::_Map_base<godot::CharacterBody2D*, std::pair<godot::CharacterBody2D* const, OrgRuntimeState>, std::allocator<std::pair<godot::CharacterBody2D* const, OrgRuntimeState> >, std::__detail::_Select1st, std::equal_to<godot::CharacterBody2D*>, std::hash<godot::CharacterBody2D*>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](godot::CharacterBody2D* const&);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/stl_vector.h:
+366:	void std::_Vector_base<double, std::allocator<double> >::~_Vector_base();
+366:	void std::_Vector_base<float, std::allocator<float> >::~_Vector_base();
+678:	void std::vector<ufunc, std::allocator<ufunc> >::vector(std::initializer_list<ufunc>, std::allocator<ufunc> const&);
+733:	void std::vector<ufunc, std::allocator<ufunc> >::~vector();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/cmath:
+97:	long double std::acos(long double);
+2239:	long double std::acosh(long double);
+116:	long double std::asin(long double);
+2257:	long double std::asinh(long double);
+135:	long double std::atan(long double);
+2275:	long double std::atanh(long double);
+2293:	long double std::cbrt(long double);
+185:	long double std::cos(long double);
+204:	long double std::cosh(long double);
+2357:	long double std::exp2(long double);
+2375:	long double std::expm1(long double);
+349:	long double std::log10(long double);
+2516:	long double std::log1p(long double);
+2535:	long double std::log2(long double);
+408:	long double std::sin(long double);
+427:	long double std::sinh(long double);
+465:	long double std::tan(long double);
+484:	long double std::tanh(long double);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/scripe/C++ Trees Limbo/tress_healt.cpp:
+20:	void JNV_e1928ce158764478d9ee::_enter_tree(jenova::sdk::Caller*);
+24:	void JNV_e1928ce158764478d9ee::_exit_tree(jenova::sdk::Caller*);
+32:	void JNV_e1928ce158764478d9ee::_process(jenova::sdk::Caller*, double);
+28:	void JNV_e1928ce158764478d9ee::_ready(jenova::sdk::Caller*);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/scripe/org.cpp:
+178:	void JNV_3a98f89e474519b6c60b::_exit_tree(jenova::sdk::Caller*);
+184:	void JNV_3a98f89e474519b6c60b::_physics_process(jenova::sdk::Caller*, double);
+164:	void JNV_3a98f89e474519b6c60b::_ready(jenova::sdk::Caller*);
+40:	void atur_hitbox_serang(godot::Area2D*, godot::CollisionShape2D*, bool);
+59:	void atur_hud_darah(godot::CharacterBody2D*, int, bool);
+104:	void keluar_state_org(godot::CharacterBody2D*, OrgState);
+67:	void mainkan_animasi_idle(godot::CharacterBody2D*);
+74:	void masuk_state_org(godot::CharacterBody2D*, OrgRuntimeState&, OrgState);
+121:	void perbarui_state_org(godot::CharacterBody2D*, OrgRuntimeState&, double);
+50:	void set_attack_box(godot::CharacterBody2D*, bool);
+112:	void ubah_state_org(godot::CharacterBody2D*, OrgRuntimeState&, OrgState);
+All defined functions:
+
+File ../../../libgcc/emutls.c:
+148:	void *__emutls_get_address(struct __emutls_object *);
+212:	void __emutls_register_common(struct __emutls_object *, word, word, void *);
+83:	static void emutls_destroy(void *);
+99:	static void emutls_init(void);
+
+File ../../../libgcc/unwind-seh.c:
+193:	int _GCC_specific_handler(PEXCEPTION_RECORD, void *, PCONTEXT, PDISPATCHER_CONTEXT, _Unwind_Personality_Fn);
+434:	_Unwind_Reason_Code _Unwind_Backtrace(_Unwind_Trace_Fn, void *);
+425:	void _Unwind_DeleteException(struct _Unwind_Exception *);
+147:	void *_Unwind_FindEnclosingFunction(void *);
+407:	_Unwind_Reason_Code _Unwind_ForcedUnwind(struct _Unwind_Exception *, _Unwind_Stop_Fn, void *);
+100:	_Unwind_Word _Unwind_GetCFA(struct _Unwind_Context *);
+158:	_Unwind_Ptr _Unwind_GetDataRelBase(struct _Unwind_Context *);
+80:	_Unwind_Word _Unwind_GetGR(struct _Unwind_Context *, int);
+108:	_Unwind_Ptr _Unwind_GetIP(struct _Unwind_Context *);
+117:	_Unwind_Ptr _Unwind_GetIPInfo(struct _Unwind_Context *, int *);
+135:	void *_Unwind_GetLanguageSpecificData(struct _Unwind_Context *);
+141:	_Unwind_Ptr _Unwind_GetRegionStart(struct _Unwind_Context *);
+164:	_Unwind_Ptr _Unwind_GetTextRelBase(struct _Unwind_Context *);
+329:	_Unwind_Reason_Code _Unwind_RaiseException(struct _Unwind_Exception *);
+346:	void _Unwind_Resume(struct _Unwind_Exception *);
+395:	_Unwind_Reason_Code _Unwind_Resume_or_Rethrow(struct _Unwind_Exception *);
+90:	void _Unwind_SetGR(struct _Unwind_Context *, int, _Unwind_Word);
+129:	void _Unwind_SetIP(struct _Unwind_Context *, _Unwind_Ptr);
+376:	static _Unwind_Reason_Code _Unwind_ForcedUnwind_Phase2(struct _Unwind_Exception *);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/.codex/graphify-runtime/numpy/_core/tests/data/generate_umath_validation_data.cpp:
+30:	void append_random_array<double>(std::vector<double, std::allocator<double> >&, double, double, unsigned long long);
+30:	void append_random_array<float>(std::vector<float, std::allocator<float> >&, float, float, unsigned long long);
+38:	std::vector<double, std::allocator<double> > computeTrueVal<double, long double>(std::vector<double, std::allocator<double> > const&, long double (*)(long double));
+38:	std::vector<float, std::allocator<float> > computeTrueVal<float, double>(std::vector<float, std::allocator<float> > const&, double (*)(double));
+63:	std::vector<double, std::allocator<double> > generate_input_vector<double>(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >);
+63:	std::vector<float, std::allocator<float> > generate_input_vector<float>(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >);
+110:	int main();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/.jenova/generate_umath_validation_data_7475061e2e12b9f8c7df.cpp:
+	static void _GLOBAL__sub_I_main();
+	static void __tcf_10();
+	static void __tcf_11();
+	static void __tcf_12();
+	static void __tcf_13();
+	static void __tcf_14();
+	static void __tcf_15();
+	static void __tcf_2();
+	static void __tcf_3();
+	static void __tcf_4();
+	static void __tcf_5();
+	static void __tcf_6();
+	static void __tcf_7();
+	static void __tcf_8();
+	static void __tcf_9();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/.jenova/JenovaModuleLoader_d34b4914d18edcbca974.cpp:
+18:	void DummyCallback(godot::ModuleInitializationLevel);
+37:	GDExtensionBool InitializeJenovaModule(InitializerData*);
+89:	bool _JenovaBoot();
+97:	bool _JenovaShutdown();
+71:	bool jenova::sdk::RegisterBootEvent(void*, int);
+75:	bool jenova::sdk::RegisterShutdownEvent(void*, int);
+79:	bool jenova::sdk::UnregisterBootEvent(void*);
+83:	bool jenova::sdk::UnregisterShutdownEvent(void*);
+55:	static bool InsertEvent(std::vector<void*, std::allocator<void*> >&, jenova::sdk::FunctionPtr, int);
+62:	static bool RemoveEvent(std::vector<void*, std::allocator<void*> >&, jenova::sdk::FunctionPtr);
+	static void _GLOBAL__sub_I__Z13DummyCallbackN5godot25ModuleInitializationLevelE();
+	static void __tcf_10();
+	static void __tcf_11();
+	static void __tcf_12();
+	static void __tcf_13();
+	static void __tcf_14();
+	static void __tcf_15();
+	static void __tcf_16();
+	static void __tcf_17();
+	static void __tcf_2();
+	static void __tcf_3();
+	static void __tcf_4();
+	static void __tcf_5();
+	static void __tcf_6();
+	static void __tcf_7();
+	static void __tcf_8();
+	static void __tcf_9();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/.jenova/tress_healt_e1928ce158764478d9ee.cpp:
+	static void _GLOBAL__sub_I__ZN24JNV_e1928ce158764478d9ee11_enter_treeEPN6jenova3sdk6CallerE();
+	static void __tcf_10();
+	static void __tcf_11();
+	static void __tcf_12();
+	static void __tcf_13();
+	static void __tcf_14();
+	static void __tcf_15();
+	static void __tcf_2();
+	static void __tcf_3();
+	static void __tcf_4();
+	static void __tcf_5();
+	static void __tcf_6();
+	static void __tcf_7();
+	static void __tcf_8();
+	static void __tcf_9();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/class_db_singleton.hpp:
+48:	void *godot::ClassDBSingleton::_gde_binding_create_callback(void*, void*);
+48:	void godot::ClassDBSingleton::_gde_binding_free_callback(void*, void*, void*);
+48:	GDExtensionBool godot::ClassDBSingleton::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/font.hpp:
+55:	void *godot::Font::_gde_binding_create_callback(void*, void*);
+55:	void godot::Font::_gde_binding_free_callback(void*, void*, void*);
+55:	GDExtensionBool godot::Font::_gde_binding_reference_callback(void*, void*, unsigned char);
+54:	void godot::Font::~Font();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/image.hpp:
+53:	void *godot::Image::_gde_binding_create_callback(void*, void*);
+53:	void godot::Image::_gde_binding_free_callback(void*, void*, void*);
+53:	GDExtensionBool godot::Image::_gde_binding_reference_callback(void*, void*, unsigned char);
+52:	void godot::Image::~Image();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/main_loop.hpp:
+44:	void *godot::MainLoop::_gde_binding_create_callback(void*, void*);
+44:	void godot::MainLoop::_gde_binding_free_callback(void*, void*, void*);
+44:	GDExtensionBool godot::MainLoop::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/material.hpp:
+47:	void *godot::Material::_gde_binding_create_callback(void*, void*);
+47:	void godot::Material::_gde_binding_free_callback(void*, void*, void*);
+47:	GDExtensionBool godot::Material::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/node.hpp:
+61:	void *godot::Node::_gde_binding_create_callback(void*, void*);
+61:	void godot::Node::_gde_binding_free_callback(void*, void*, void*);
+61:	GDExtensionBool godot::Node::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/object.hpp:
+50:	void *godot::Object::_gde_binding_create_callback(void*, void*);
+50:	void godot::Object::_gde_binding_free_callback(void*, void*, void*);
+50:	GDExtensionBool godot::Object::_gde_binding_reference_callback(void*, void*, unsigned char);
+166:	void godot::Object::~Object();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/ref_counted.hpp:
+44:	void *godot::RefCounted::_gde_binding_create_callback(void*, void*);
+44:	void godot::RefCounted::_gde_binding_free_callback(void*, void*, void*);
+44:	GDExtensionBool godot::RefCounted::_gde_binding_reference_callback(void*, void*, unsigned char);
+43:	void godot::RefCounted::~RefCounted();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/resource.hpp:
+50:	void *godot::Resource::_gde_binding_create_callback(void*, void*);
+50:	void godot::Resource::_gde_binding_free_callback(void*, void*, void*);
+50:	GDExtensionBool godot::Resource::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/scene_tree.hpp:
+59:	void *godot::SceneTree::_gde_binding_create_callback(void*, void*);
+59:	void godot::SceneTree::_gde_binding_free_callback(void*, void*, void*);
+59:	GDExtensionBool godot::SceneTree::_gde_binding_reference_callback(void*, void*, unsigned char);
+58:	void godot::SceneTree::~SceneTree();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/shader.hpp:
+50:	void *godot::Shader::_gde_binding_create_callback(void*, void*);
+50:	void godot::Shader::_gde_binding_free_callback(void*, void*, void*);
+50:	GDExtensionBool godot::Shader::_gde_binding_reference_callback(void*, void*, unsigned char);
+49:	void godot::Shader::~Shader();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/text_server.hpp:
+66:	void *godot::TextServer::_gde_binding_create_callback(void*, void*);
+66:	void godot::TextServer::_gde_binding_free_callback(void*, void*, void*);
+66:	GDExtensionBool godot::TextServer::_gde_binding_reference_callback(void*, void*, unsigned char);
+65:	void godot::TextServer::~TextServer();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/texture.hpp:
+45:	void *godot::Texture::_gde_binding_create_callback(void*, void*);
+45:	void godot::Texture::_gde_binding_free_callback(void*, void*, void*);
+45:	GDExtensionBool godot::Texture::_gde_binding_reference_callback(void*, void*, unsigned char);
+44:	void godot::Texture::~Texture();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/texture2d.hpp:
+52:	void *godot::Texture2D::_gde_binding_create_callback(void*, void*);
+52:	void godot::Texture2D::_gde_binding_free_callback(void*, void*, void*);
+52:	GDExtensionBool godot::Texture2D::_gde_binding_reference_callback(void*, void*, unsigned char);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/wrapped.hpp:
+86:	bool godot::Wrapped::_is_extension_class() const;
+116:	void godot::Wrapped::~Wrapped();
+172:	void godot::internal::EngineClassRegistration<godot::ClassDBSingleton>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Font>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Image>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::MainLoop>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Material>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Node>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Object>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::RefCounted>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Resource>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::SceneTree>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Shader>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::TextServer>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Texture2D>::callback();
+172:	void godot::internal::EngineClassRegistration<godot::Texture>::callback();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/core/memory.hpp:
+119:	void godot::memdelete_allocator<godot::List<godot::PropertyInfo, godot::DefaultAllocator>::Element, godot::DefaultAllocator>(godot::List<godot::PropertyInfo, godot::DefaultAllocator>::Element*);
+119:	void godot::memdelete_allocator<godot::List<godot::PropertyInfo, godot::DefaultAllocator>::_Data, godot::DefaultAllocator>(godot::List<godot::PropertyInfo, godot::DefaultAllocator>::_Data*);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/basic_string.h:
+285:	void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose();
+552:	void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&);
+646:	void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string<std::allocator<char> >(char const*, std::allocator<char> const&);
+3616:	std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >(char const*, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/basic_string.tcc:
+413:	std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_append(char const*, unsigned long long);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/stl_vector.h:
+366:	void std::_Vector_base<double, std::allocator<double> >::~_Vector_base();
+366:	void std::_Vector_base<float, std::allocator<float> >::~_Vector_base();
+678:	void std::vector<ufunc, std::allocator<ufunc> >::vector(std::initializer_list<ufunc>, std::allocator<ufunc> const&);
+733:	void std::vector<ufunc, std::allocator<ufunc> >::~vector();
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/cmath:
+97:	long double std::acos(long double);
+2239:	long double std::acosh(long double);
+116:	long double std::asin(long double);
+2257:	long double std::asinh(long double);
+135:	long double std::atan(long double);
+2275:	long double std::atanh(long double);
+2293:	long double std::cbrt(long double);
+185:	long double std::cos(long double);
+204:	long double std::cosh(long double);
+2357:	long double std::exp2(long double);
+2375:	long double std::expm1(long double);
+349:	long double std::log10(long double);
+2516:	long double std::log1p(long double);
+2535:	long double std::log2(long double);
+408:	long double std::sin(long double);
+427:	long double std::sinh(long double);
+465:	long double std::tan(long double);
+484:	long double std::tanh(long double);
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/scripe/C++ Trees Limbo/tress_healt.cpp:
+20:	void JNV_e1928ce158764478d9ee::_enter_tree(jenova::sdk::Caller*);
+24:	void JNV_e1928ce158764478d9ee::_exit_tree(jenova::sdk::Caller*);
+32:	void JNV_e1928ce158764478d9ee::_process(jenova::sdk::Caller*, double);
+28:	void JNV_e1928ce158764478d9ee::_ready(jenova::sdk::Caller*);

@@ -1,0 +1,14 @@
+AnimatedSprite2D
+CharacterBody2D
+Label
+Button
+Control
+CanvasLayer
+CollisionShape2D
+Area2D
+Timer
+TextureProgressBar
+AnimationPlayer
+TileMapLayer
+ProgressBar
+NavigationAgent2D

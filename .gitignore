@@ -1,6 +1,7 @@
 # Godot 4+ specific ignores
 .godot/
 .vscode/
+.codex/graphify-runtime/
 /android/
 *.tmp
 Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/

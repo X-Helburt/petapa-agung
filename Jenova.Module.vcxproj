@@ -33,7 +33,7 @@
 		<IntDir>.jenova\VisualStudio\</IntDir>
 		<BuiltInDir>.jenova\BuiltInScripts\</BuiltInDir>
 		<TargetExt>.dll</TargetExt>
-		<JenovaConfiguration>eNqNkV9PwjAUxd/5FMteIePfgM033NDMoBBBXpwhXXeB6tYut60JIXx3u00NBoy+dOk9v3vv2emhYVn2OE2ZYoKTLIQCeAqcMpD2lWXbrZ96xGmmUwgZAlUCf6GmLEGC+4vUtWaZYnxO1K4sOq/AxTuJ46oe8QVFVigZxzUdaKlEHoi8YBmg+eaEpyfTan3K+Nsl9RY4IFEQQqK3Ed8IzEnp0BAKNVRMxBVgDikz3JmpFZOaZAulUya+LM20KrQ6Q2txjlCgoCClwBA2jFeJVJbuJg+z1XgdPC2Ws/uaftRcsRxWgLJ2ZXecvuM7fi3XWUwMo+oIn03Vsg7V+a3fmGTKVlneoB00m9YSAaQ1ZXki2gqNmfUOSKYcWhTV5JPuyDy2mb8vJ0DX73kUugNvNHTdkZf6AHaFH1v/2Cxw+9eGPvG9jeeDO3IHXT8Z0mEn+dxgzpeTv5aBMOGYnl7j+AHFfs8y</JenovaConfiguration>
+		<JenovaConfiguration>eNp1kE9PAjEQxe8kfIemV8wiivLnhrto1qAQQS6uIWU7yOhuu2mnJoT43U0pIUTwNOl7v5m+vG29xhgfSImEWokigQqUBJUjWN5nnF/8AVKVF05CggZy0uY/bIRLI8zmPHbnsCBUE0Frr0afoPS3yLKdnqppbrAim2V7PHaWdBnrssICTKzLUih5fC8AI1RfZ+0HUGAEQQJL95GqlTal8Cl5n5FxEKBUEZgSJAqCk2BztE4UU3IS9SHW2FHl6ITlwZ0YqIzOwVptElih2hWzi/U4fB7PB4v4dTobP+3xF6cIS5iDsSEZv4yuo17U2/uhk6EipNDlm5cZ24ZxIO6xAL9t/QuacaPBZgbAshGWS90kA9Yu1iAKivKqCseP1lMJ/ouNPwGt3lU3h9ZNt3Pbbne6sgfAA//jx/txMhtrp4j3Wate+/kFHg62CA==</JenovaConfiguration>
 	</PropertyGroup>
 	<ItemDefinitionGroup>
 		<ClCompile>
@@ -69,9 +69,6 @@
 	<ItemGroup>
 		<ClCompile Include="scripe\C++ Trees Limbo\tress_healt.cpp">
 			<UniqueIdentity>e1928ce158764478d9ee</UniqueIdentity>
-		</ClCompile>
-		<ClCompile Include="scripe\org.cpp">
-			<UniqueIdentity>3a98f89e474519b6c60b</UniqueIdentity>
 		</ClCompile>
 	</ItemGroup>
 	<Target Name="JenovaPreBuild" BeforeTargets="JenovaBuild">

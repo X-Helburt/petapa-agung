@@ -12,8 +12,5 @@
     <ClCompile Include="scripe\C++ Trees Limbo\tress_healt.cpp">
       <Filter>scripe\C++ Trees Limbo</Filter>
     </ClCompile>
-    <ClCompile Include="scripe\org.cpp">
-      <Filter>scripe</Filter>
-    </ClCompile>
   </ItemGroup>
 </Project>

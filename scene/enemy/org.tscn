@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://dg026n7r5hlaw"]
 
 [ext_resource type="Texture2D" uid="uid://bkxn0w0amvae0" path="res://sprites/characters/Tiny RPG Character Asset Pack -Demo Soldier&Orc/Tiny RPG Character Asset Pack -Demo Soldier&Orc/Orc/Orc.png" id="1_5jg7s"]
-[ext_resource type="Script" uid="uid://c3rjfac5073he" path="res://scripe/org.cpp" id="1_fr784"]
+[ext_resource type="Script" uid="uid://butd77ploj2l" path="res://scripe/org.gd" id="1_21ug7"]
+[ext_resource type="Script" uid="uid://c2irbw1tpmmy5" path="res://scripe/state org/area_org_deteksi.gd" id="3_ghay0"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_fr784"]
 atlas = ExtResource("1_5jg7s")
@@ -63,7 +64,7 @@ radius = 23.0
 radius = 171.29214
 
 [node name="Org" type="CharacterBody2D" unique_id=229640688 groups=["musuh"]]
-script = ExtResource("1_fr784")
+script = ExtResource("1_21ug7")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=463189050]
 texture_filter = 1
@@ -88,6 +89,7 @@ debug_color = Color(0.8756995, 0.32713947, 0.29144368, 0.41960785)
 [node name="AreaDeteksi" type="Area2D" parent="." unique_id=2003878090]
 collision_layer = 2
 collision_mask = 2
+script = ExtResource("3_ghay0")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AreaDeteksi" unique_id=420434896]
 shape = SubResource("CircleShape2D_detection")

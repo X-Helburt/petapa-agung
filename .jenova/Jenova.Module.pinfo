@@ -1,0 +1,634 @@
+All defined variables:
+
+File ../../../libgcc/emutls.c:
+79:	static __gthread_key_t emutls_key;
+77:	static __gthread_mutex_t emutls_mutex;
+80:	static pointer emutls_size;
+
+File ../../../libgcc/libgcc2.c:
+3195:	func_ptr __CTOR_LIST__[2];
+3196:	func_ptr __DTOR_LIST__[2];
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/.jenova/JenovaModuleLoader_d34b4914d18edcbca974.cpp:
+24:	jenova::sdk::JenovaSDK *jenova::sdk::bridge;
+53:	static std::vector<void*, std::allocator<void*> > bootFunctions;
+54:	static std::vector<void*, std::allocator<void*> > shutdownFunctions;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/accessibility_server.hpp:
+53:	const GDExtensionInstanceBindingCallbacks godot::AccessibilityServer::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/animated_sprite2d.hpp:
+50:	const GDExtensionInstanceBindingCallbacks godot::AnimatedSprite2D::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/area2d.hpp:
+50:	const GDExtensionInstanceBindingCallbacks godot::Area2D::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/canvas_item.hpp:
+67:	const GDExtensionInstanceBindingCallbacks godot::CanvasItem::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/character_body2d.hpp:
+48:	const GDExtensionInstanceBindingCallbacks godot::CharacterBody2D::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/class_db_singleton.hpp:
+48:	const GDExtensionInstanceBindingCallbacks godot::ClassDBSingleton::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/collision_object2d.hpp:
+54:	const GDExtensionInstanceBindingCallbacks godot::CollisionObject2D::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/collision_shape2d.hpp:
+49:	const GDExtensionInstanceBindingCallbacks godot::CollisionShape2D::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/control.hpp:
+66:	const GDExtensionInstanceBindingCallbacks godot::Control::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/font.hpp:
+55:	const GDExtensionInstanceBindingCallbacks godot::Font::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/image.hpp:
+151:	const int godot::Image::MAX_HEIGHT;
+150:	const int godot::Image::MAX_WIDTH;
+53:	const GDExtensionInstanceBindingCallbacks godot::Image::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/kinematic_collision2d.hpp:
+49:	const GDExtensionInstanceBindingCallbacks godot::KinematicCollision2D::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/main_loop.hpp:
+44:	const GDExtensionInstanceBindingCallbacks godot::MainLoop::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/material.hpp:
+47:	const GDExtensionInstanceBindingCallbacks godot::Material::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/node.hpp:
+61:	const GDExtensionInstanceBindingCallbacks godot::Node::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/node2d.hpp:
+48:	const GDExtensionInstanceBindingCallbacks godot::Node2D::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/object.hpp:
+63:	const int godot::Object::NOTIFICATION_EXTENSION_RELOADED;
+61:	const int godot::Object::NOTIFICATION_POSTINITIALIZE;
+62:	const int godot::Object::NOTIFICATION_PREDELETE;
+50:	const GDExtensionInstanceBindingCallbacks godot::Object::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/physics_body2d.hpp:
+51:	const GDExtensionInstanceBindingCallbacks godot::PhysicsBody2D::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/range.hpp:
+46:	const GDExtensionInstanceBindingCallbacks godot::Range::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/ref_counted.hpp:
+44:	const GDExtensionInstanceBindingCallbacks godot::RefCounted::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/resource.hpp:
+50:	const GDExtensionInstanceBindingCallbacks godot::Resource::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/scene_tree.hpp:
+59:	const GDExtensionInstanceBindingCallbacks godot::SceneTree::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/shader.hpp:
+50:	const GDExtensionInstanceBindingCallbacks godot::Shader::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/text_server.hpp:
+66:	const GDExtensionInstanceBindingCallbacks godot::TextServer::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/texture.hpp:
+45:	const GDExtensionInstanceBindingCallbacks godot::Texture::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/texture2d.hpp:
+52:	const GDExtensionInstanceBindingCallbacks godot::Texture2D::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/texture_progress_bar.hpp:
+50:	const GDExtensionInstanceBindingCallbacks godot::TextureProgressBar::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/core/memory.hpp:
+77:	const size_t godot::Memory::DATA_OFFSET;
+76:	const size_t godot::Memory::ELEMENT_OFFSET;
+75:	const size_t godot::Memory::SIZE_OFFSET;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/templates/hashfuncs.hpp:
+556:	static const uint32_t godot::HASH_TABLE_SIZE_MAX;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/array.hpp:
+62:	const size_t godot::Array::ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/callable.hpp:
+50:	const size_t godot::Callable::CALLABLE_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/dictionary.hpp:
+46:	const size_t godot::Dictionary::DICTIONARY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/node_path.hpp:
+48:	const size_t godot::NodePath::NODE_PATH_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_byte_array.hpp:
+59:	const size_t godot::PackedByteArray::PACKED_BYTE_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_color_array.hpp:
+53:	const size_t godot::PackedColorArray::PACKED_COLOR_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_float32_array.hpp:
+50:	const size_t godot::PackedFloat32Array::PACKED_FLOAT32_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_float64_array.hpp:
+50:	const size_t godot::PackedFloat64Array::PACKED_FLOAT64_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_int32_array.hpp:
+50:	const size_t godot::PackedInt32Array::PACKED_INT32_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_int64_array.hpp:
+50:	const size_t godot::PackedInt64Array::PACKED_INT64_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_string_array.hpp:
+53:	const size_t godot::PackedStringArray::PACKED_STRING_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_vector2_array.hpp:
+54:	const size_t godot::PackedVector2Array::PACKED_VECTOR2_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_vector3_array.hpp:
+54:	const size_t godot::PackedVector3Array::PACKED_VECTOR3_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_vector4_array.hpp:
+53:	const size_t godot::PackedVector4Array::PACKED_VECTOR4_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/rid.hpp:
+46:	const size_t godot::RID::RID_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/signal.hpp:
+49:	const size_t godot::Signal::SIGNAL_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/string.hpp:
+82:	const size_t godot::String::STRING_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/string_name.hpp:
+79:	const size_t godot::StringName::STRING_NAME_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/vector2.hpp:
+42:	const int godot::Vector2::AXIS_COUNT;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/vector2i.hpp:
+42:	const int godot::Vector2i::AXIS_COUNT;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/vector3.hpp:
+44:	const int godot::Vector3::AXIS_COUNT;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/vector3i.hpp:
+42:	const int godot::Vector3i::AXIS_COUNT;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/vector4.hpp:
+42:	const int godot::Vector4::AXIS_COUNT;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/vector4i.hpp:
+42:	const int godot::Vector4i::AXIS_COUNT;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/atomic:
+959:	const bool std::atomic<unsigned long long>::is_always_lock_free;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/atomic_base.h:
+345:	const int std::__atomic_base<unsigned long long>::_S_alignment;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/charconv.h:
+48:	static const bool std::__detail::__integer_to_chars_is_unsigned;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/hashtable_policy.h:
+588:	const std::size_t std::__detail::_Prime_rehash_policy::_S_growth_factor;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/locale_classes.h:
+113:	const std::locale::category std::locale::all;
+109:	const std::locale::category std::locale::collate;
+107:	const std::locale::category std::locale::ctype;
+112:	const std::locale::category std::locale::messages;
+111:	const std::locale::category std::locale::monetary;
+106:	const std::locale::category std::locale::none;
+108:	const std::locale::category std::locale::numeric;
+110:	const std::locale::category std::locale::time;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/stl_pair.h:
+82:	const std::piecewise_construct_t std::piecewise_construct;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/concepts:
+134:	static const bool std::__detail::__destructible;
+131:	static const bool std::__detail::__destructible_impl;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/ratio:
+309:	static const bool std::__is_ratio_v;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/type_traits:
+1311:	static const bool std::__is_implicitly_default_constructible_v;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/scripe/C++ Trees Limbo/tress_healt.cpp:
+14:	static godot::Node *self;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/scripe/org.cpp:
+198:	OrgAttackState org_attack_state;
+199:	OrgDeadState org_dead_state;
+196:	OrgIdleState org_idle_state;
+50:	std::unordered_map<godot::CharacterBody2D*, OrgRuntimeState, std::hash<godot::CharacterBody2D*>, std::equal_to<godot::CharacterBody2D*>, std::allocator<std::pair<godot::CharacterBody2D* const, OrgRuntimeState> > > org_states;
+197:	OrgWalkState org_walk_state;
+46:	static const double ORG_ATTACK_ACTIVE_TIME;
+45:	static const double ORG_ATTACK_COOLDOWN;
+44:	static const double ORG_ATTACK_RANGE;
+48:	static const double ORG_DETECTION_RADIUS;
+47:	static const int ORG_MAX_HEALTH;
+43:	static const double ORG_SPEED;
+All defined variables:
+
+File ../../../libgcc/emutls.c:
+79:	static __gthread_key_t emutls_key;
+77:	static __gthread_mutex_t emutls_mutex;
+80:	static pointer emutls_size;
+
+File ../../../libgcc/libgcc2.c:
+3195:	func_ptr __CTOR_LIST__[2];
+3196:	func_ptr __DTOR_LIST__[2];
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/.jenova/JenovaModuleLoader_d34b4914d18edcbca974.cpp:
+24:	jenova::sdk::JenovaSDK *jenova::sdk::bridge;
+53:	static std::vector<void*, std::allocator<void*> > bootFunctions;
+54:	static std::vector<void*, std::allocator<void*> > shutdownFunctions;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/accessibility_server.hpp:
+53:	const GDExtensionInstanceBindingCallbacks godot::AccessibilityServer::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/animated_sprite2d.hpp:
+50:	const GDExtensionInstanceBindingCallbacks godot::AnimatedSprite2D::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/area2d.hpp:
+50:	const GDExtensionInstanceBindingCallbacks godot::Area2D::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/canvas_item.hpp:
+67:	const GDExtensionInstanceBindingCallbacks godot::CanvasItem::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/character_body2d.hpp:
+48:	const GDExtensionInstanceBindingCallbacks godot::CharacterBody2D::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/class_db_singleton.hpp:
+48:	const GDExtensionInstanceBindingCallbacks godot::ClassDBSingleton::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/collision_object2d.hpp:
+54:	const GDExtensionInstanceBindingCallbacks godot::CollisionObject2D::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/collision_shape2d.hpp:
+49:	const GDExtensionInstanceBindingCallbacks godot::CollisionShape2D::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/control.hpp:
+66:	const GDExtensionInstanceBindingCallbacks godot::Control::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/font.hpp:
+55:	const GDExtensionInstanceBindingCallbacks godot::Font::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/image.hpp:
+151:	const int godot::Image::MAX_HEIGHT;
+150:	const int godot::Image::MAX_WIDTH;
+53:	const GDExtensionInstanceBindingCallbacks godot::Image::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/kinematic_collision2d.hpp:
+49:	const GDExtensionInstanceBindingCallbacks godot::KinematicCollision2D::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/main_loop.hpp:
+44:	const GDExtensionInstanceBindingCallbacks godot::MainLoop::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/material.hpp:
+47:	const GDExtensionInstanceBindingCallbacks godot::Material::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/node.hpp:
+61:	const GDExtensionInstanceBindingCallbacks godot::Node::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/node2d.hpp:
+48:	const GDExtensionInstanceBindingCallbacks godot::Node2D::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/object.hpp:
+63:	const int godot::Object::NOTIFICATION_EXTENSION_RELOADED;
+61:	const int godot::Object::NOTIFICATION_POSTINITIALIZE;
+62:	const int godot::Object::NOTIFICATION_PREDELETE;
+50:	const GDExtensionInstanceBindingCallbacks godot::Object::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/physics_body2d.hpp:
+51:	const GDExtensionInstanceBindingCallbacks godot::PhysicsBody2D::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/range.hpp:
+46:	const GDExtensionInstanceBindingCallbacks godot::Range::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/ref_counted.hpp:
+44:	const GDExtensionInstanceBindingCallbacks godot::RefCounted::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/resource.hpp:
+50:	const GDExtensionInstanceBindingCallbacks godot::Resource::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/scene_tree.hpp:
+59:	const GDExtensionInstanceBindingCallbacks godot::SceneTree::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/shader.hpp:
+50:	const GDExtensionInstanceBindingCallbacks godot::Shader::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/text_server.hpp:
+66:	const GDExtensionInstanceBindingCallbacks godot::TextServer::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/texture.hpp:
+45:	const GDExtensionInstanceBindingCallbacks godot::Texture::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/texture2d.hpp:
+52:	const GDExtensionInstanceBindingCallbacks godot::Texture2D::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/texture_progress_bar.hpp:
+50:	const GDExtensionInstanceBindingCallbacks godot::TextureProgressBar::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/core/memory.hpp:
+77:	const size_t godot::Memory::DATA_OFFSET;
+76:	const size_t godot::Memory::ELEMENT_OFFSET;
+75:	const size_t godot::Memory::SIZE_OFFSET;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/templates/hashfuncs.hpp:
+556:	static const uint32_t godot::HASH_TABLE_SIZE_MAX;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/array.hpp:
+62:	const size_t godot::Array::ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/callable.hpp:
+50:	const size_t godot::Callable::CALLABLE_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/dictionary.hpp:
+46:	const size_t godot::Dictionary::DICTIONARY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/node_path.hpp:
+48:	const size_t godot::NodePath::NODE_PATH_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_byte_array.hpp:
+59:	const size_t godot::PackedByteArray::PACKED_BYTE_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_color_array.hpp:
+53:	const size_t godot::PackedColorArray::PACKED_COLOR_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_float32_array.hpp:
+50:	const size_t godot::PackedFloat32Array::PACKED_FLOAT32_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_float64_array.hpp:
+50:	const size_t godot::PackedFloat64Array::PACKED_FLOAT64_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_int32_array.hpp:
+50:	const size_t godot::PackedInt32Array::PACKED_INT32_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_int64_array.hpp:
+50:	const size_t godot::PackedInt64Array::PACKED_INT64_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_string_array.hpp:
+53:	const size_t godot::PackedStringArray::PACKED_STRING_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_vector2_array.hpp:
+54:	const size_t godot::PackedVector2Array::PACKED_VECTOR2_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_vector3_array.hpp:
+54:	const size_t godot::PackedVector3Array::PACKED_VECTOR3_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_vector4_array.hpp:
+53:	const size_t godot::PackedVector4Array::PACKED_VECTOR4_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/rid.hpp:
+46:	const size_t godot::RID::RID_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/signal.hpp:
+49:	const size_t godot::Signal::SIGNAL_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/string.hpp:
+82:	const size_t godot::String::STRING_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/string_name.hpp:
+79:	const size_t godot::StringName::STRING_NAME_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/vector2.hpp:
+42:	const int godot::Vector2::AXIS_COUNT;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/vector2i.hpp:
+42:	const int godot::Vector2i::AXIS_COUNT;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/vector3.hpp:
+44:	const int godot::Vector3::AXIS_COUNT;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/vector3i.hpp:
+42:	const int godot::Vector3i::AXIS_COUNT;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/vector4.hpp:
+42:	const int godot::Vector4::AXIS_COUNT;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/vector4i.hpp:
+42:	const int godot::Vector4i::AXIS_COUNT;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/atomic:
+959:	const bool std::atomic<unsigned long long>::is_always_lock_free;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/atomic_base.h:
+345:	const int std::__atomic_base<unsigned long long>::_S_alignment;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/charconv.h:
+48:	static const bool std::__detail::__integer_to_chars_is_unsigned;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/hashtable_policy.h:
+588:	const std::size_t std::__detail::_Prime_rehash_policy::_S_growth_factor;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/locale_classes.h:
+113:	const std::locale::category std::locale::all;
+109:	const std::locale::category std::locale::collate;
+107:	const std::locale::category std::locale::ctype;
+112:	const std::locale::category std::locale::messages;
+111:	const std::locale::category std::locale::monetary;
+106:	const std::locale::category std::locale::none;
+108:	const std::locale::category std::locale::numeric;
+110:	const std::locale::category std::locale::time;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/stl_pair.h:
+82:	const std::piecewise_construct_t std::piecewise_construct;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/concepts:
+134:	static const bool std::__detail::__destructible;
+131:	static const bool std::__detail::__destructible_impl;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/ratio:
+309:	static const bool std::__is_ratio_v;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/type_traits:
+1311:	static const bool std::__is_implicitly_default_constructible_v;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/scripe/C++ Trees Limbo/tress_healt.cpp:
+14:	static godot::Node *self;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/scripe/org.cpp:
+38:	std::unordered_map<godot::CharacterBody2D*, OrgRuntimeState, std::hash<godot::CharacterBody2D*>, std::equal_to<godot::CharacterBody2D*>, std::allocator<std::pair<godot::CharacterBody2D* const, OrgRuntimeState> > > org_states;
+34:	static const double ORG_ATTACK_ACTIVE_TIME;
+33:	static const double ORG_ATTACK_COOLDOWN;
+32:	static const double ORG_ATTACK_RANGE;
+36:	static const double ORG_DETECTION_RADIUS;
+35:	static const int ORG_MAX_HEALTH;
+31:	static const double ORG_SPEED;
+All defined variables:
+
+File ../../../libgcc/emutls.c:
+79:	static __gthread_key_t emutls_key;
+77:	static __gthread_mutex_t emutls_mutex;
+80:	static pointer emutls_size;
+
+File ../../../libgcc/libgcc2.c:
+3195:	func_ptr __CTOR_LIST__[2];
+3196:	func_ptr __DTOR_LIST__[2];
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/.jenova/JenovaModuleLoader_d34b4914d18edcbca974.cpp:
+24:	jenova::sdk::JenovaSDK *jenova::sdk::bridge;
+53:	static std::vector<void*, std::allocator<void*> > bootFunctions;
+54:	static std::vector<void*, std::allocator<void*> > shutdownFunctions;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/class_db_singleton.hpp:
+48:	const GDExtensionInstanceBindingCallbacks godot::ClassDBSingleton::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/font.hpp:
+55:	const GDExtensionInstanceBindingCallbacks godot::Font::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/image.hpp:
+151:	const int godot::Image::MAX_HEIGHT;
+150:	const int godot::Image::MAX_WIDTH;
+53:	const GDExtensionInstanceBindingCallbacks godot::Image::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/main_loop.hpp:
+44:	const GDExtensionInstanceBindingCallbacks godot::MainLoop::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/material.hpp:
+47:	const GDExtensionInstanceBindingCallbacks godot::Material::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/node.hpp:
+61:	const GDExtensionInstanceBindingCallbacks godot::Node::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/object.hpp:
+63:	const int godot::Object::NOTIFICATION_EXTENSION_RELOADED;
+61:	const int godot::Object::NOTIFICATION_POSTINITIALIZE;
+62:	const int godot::Object::NOTIFICATION_PREDELETE;
+50:	const GDExtensionInstanceBindingCallbacks godot::Object::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/ref_counted.hpp:
+44:	const GDExtensionInstanceBindingCallbacks godot::RefCounted::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/resource.hpp:
+50:	const GDExtensionInstanceBindingCallbacks godot::Resource::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/scene_tree.hpp:
+59:	const GDExtensionInstanceBindingCallbacks godot::SceneTree::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/shader.hpp:
+50:	const GDExtensionInstanceBindingCallbacks godot::Shader::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/text_server.hpp:
+66:	const GDExtensionInstanceBindingCallbacks godot::TextServer::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/texture.hpp:
+45:	const GDExtensionInstanceBindingCallbacks godot::Texture::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/classes/texture2d.hpp:
+52:	const GDExtensionInstanceBindingCallbacks godot::Texture2D::_gde_binding_callbacks;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/core/memory.hpp:
+77:	const size_t godot::Memory::DATA_OFFSET;
+76:	const size_t godot::Memory::ELEMENT_OFFSET;
+75:	const size_t godot::Memory::SIZE_OFFSET;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/templates/hashfuncs.hpp:
+556:	static const uint32_t godot::HASH_TABLE_SIZE_MAX;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/array.hpp:
+62:	const size_t godot::Array::ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/callable.hpp:
+50:	const size_t godot::Callable::CALLABLE_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/dictionary.hpp:
+46:	const size_t godot::Dictionary::DICTIONARY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/node_path.hpp:
+48:	const size_t godot::NodePath::NODE_PATH_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_byte_array.hpp:
+59:	const size_t godot::PackedByteArray::PACKED_BYTE_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_color_array.hpp:
+53:	const size_t godot::PackedColorArray::PACKED_COLOR_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_float32_array.hpp:
+50:	const size_t godot::PackedFloat32Array::PACKED_FLOAT32_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_float64_array.hpp:
+50:	const size_t godot::PackedFloat64Array::PACKED_FLOAT64_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_int32_array.hpp:
+50:	const size_t godot::PackedInt32Array::PACKED_INT32_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_int64_array.hpp:
+50:	const size_t godot::PackedInt64Array::PACKED_INT64_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_string_array.hpp:
+53:	const size_t godot::PackedStringArray::PACKED_STRING_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_vector2_array.hpp:
+54:	const size_t godot::PackedVector2Array::PACKED_VECTOR2_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_vector3_array.hpp:
+54:	const size_t godot::PackedVector3Array::PACKED_VECTOR3_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/packed_vector4_array.hpp:
+53:	const size_t godot::PackedVector4Array::PACKED_VECTOR4_ARRAY_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/rid.hpp:
+46:	const size_t godot::RID::RID_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/signal.hpp:
+49:	const size_t godot::Signal::SIGNAL_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/string.hpp:
+82:	const size_t godot::String::STRING_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/string_name.hpp:
+79:	const size_t godot::StringName::STRING_NAME_SIZE;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/vector2.hpp:
+42:	const int godot::Vector2::AXIS_COUNT;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/vector2i.hpp:
+42:	const int godot::Vector2i::AXIS_COUNT;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/vector3.hpp:
+44:	const int godot::Vector3::AXIS_COUNT;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/vector3i.hpp:
+42:	const int godot::Vector3i::AXIS_COUNT;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/vector4.hpp:
+42:	const int godot::Vector4::AXIS_COUNT;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/GodotSDK-4.7.0/Godot/variant/vector4i.hpp:
+42:	const int godot::Vector4i::AXIS_COUNT;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/atomic:
+959:	const bool std::atomic<unsigned long long>::is_always_lock_free;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/atomic_base.h:
+345:	const int std::__atomic_base<unsigned long long>::_S_alignment;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/charconv.h:
+48:	static const bool std::__detail::__integer_to_chars_is_unsigned;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/bits/locale_classes.h:
+113:	const std::locale::category std::locale::all;
+109:	const std::locale::category std::locale::collate;
+107:	const std::locale::category std::locale::ctype;
+112:	const std::locale::category std::locale::messages;
+111:	const std::locale::category std::locale::monetary;
+106:	const std::locale::category std::locale::none;
+108:	const std::locale::category std::locale::numeric;
+110:	const std::locale::category std::locale::time;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/concepts:
+134:	static const bool std::__detail::__destructible;
+131:	static const bool std::__detail::__destructible_impl;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/ratio:
+309:	static const bool std::__is_ratio_v;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/Jenova/Packages/JenovaMinGWCompiler-14.2.0-LLVM/include/c++/14.2.0/type_traits:
+1311:	static const bool std::__is_implicitly_default_constructible_v;
+
+File C:/Users/SHOFIY SALSABILA/OneDrive/Desktop/godot/Petapa agung/scripe/C++ Trees Limbo/tress_healt.cpp:
+14:	static godot::Node *self;
